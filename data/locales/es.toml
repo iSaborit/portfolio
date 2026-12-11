@@ -1,0 +1,192 @@
+# Locale español
+
+[meta]
+lang_name = "Español"
+lang_native = "ES"
+site_title = "Iker Saborit López"
+site_description = "Iker Saborit López — construyendo sistemas operativos y herramientas que hacen legibles los sistemas complejos"
+tagline = "entusiasta de los microkernels · creador de herramientas · friki de los sistemas"
+availability = "Buscando prácticas de verano 2027 en cualquier parte del mundo — software de bajo nivel, sistemas embebidos."
+hero_intro = "Soy Iker — me gusta destripar ordenadores para entender cómo funcionan y luego construir otros mejores. Trabajo en sistemas operativos y microkernels, en herramientas de desarrollo que hacen legibles los sistemas complejos y, de vez en cuando, en alguna herramienta integral que simplemente ahorra horas de trabajo."
+
+[nav]
+home = "Inicio"
+projects = "Proyectos"
+blog = "Blog"
+cv = "CV"
+contact = "Contacto"
+skip_to_content = "Saltar al contenido"
+search_placeholder = "Buscar proyectos, artículos, etiquetas, acciones..."
+search_button = "Buscar"
+theme_toggle = "Cambiar tema de color"
+language_label = "Idioma"
+
+[home]
+cta_projects = "Ver proyectos"
+cta_cv = "Ver CV"
+cta_contact = "Contactar"
+spec_location = "Ubicación"
+spec_focus = "Enfoque"
+spec_focus_value = "SO · Microkernels · Embebidos"
+spec_stack = "Stack principal"
+spec_stack_value = "Rust · C · Linux · STM32"
+spec_status = "Disponibilidad"
+spec_status_value = "Prácticas verano 2027"
+about_title = "Sobre mí"
+about_paragraphs = [
+  "Soy estudiante de 4.º año de ingeniería en el INSA Toulouse (Informatique et Réseaux), especializado en SIEC — sistemas embebidos críticos y en tiempo real. Esa es mi mitad responsable.",
+  "A la otra mitad simplemente le gusta desmontar cosas. Me atraen los sistemas operativos (en especial los microkernels), los sistemas experimentales, las nuevas interfaces y las herramientas que hacen que los sistemas complejos resulten legibles en lugar de intimidantes.",
+  "Sobre todo me importa construir cosas que sean realmente útiles — ya sea un diseño de kernel en mi cabeza o una herramienta integral que ahorre horas en un flujo de trabajo tedioso.",
+]
+focus_title = "Áreas de interés"
+focus_items = [
+  "Sistemas operativos y diseño de microkernels",
+  "Desarrollo de sistemas experimentales",
+  "Herramientas de desarrollo y visualización de sistemas",
+  "Interacción persona-sistema y nuevas interfaces",
+  "Sistemas embebidos críticos y en tiempo real",
+]
+projects_title = "Proyectos destacados"
+projects_all = "Todos los proyectos"
+experience_title = "Experiencia"
+experience_full_cv = "CV completo y formación"
+blog_title = "Últimos artículos"
+blog_all = "Todos los artículos"
+contact_title = "Contacto"
+contact_body = "¿Quieres colaborar, charlar sobre sistemas o simplemente saludar? Escríbeme por correo o encuéntrame en GitHub y LinkedIn."
+contact_personal_email = "Correo personal"
+contact_univ_email = "Correo universitario"
+copy_email = "Copiar correo"
+copied = "¡Copiado!"
+
+[sections]
+projects_title = "Proyectos"
+projects_subtitle = "Código de sistemas, herramientas de desarrollo y experimentos deliberados hechos para entender cómo funcionan las cosas de verdad."
+blog_title = "Blog"
+blog_subtitle = "Notas sobre ingeniería de sistemas, construcción de herramientas y aprender desmontando cosas."
+tags_title = "Etiquetas"
+tags_subtitle = "Explora proyectos y artículos por tema."
+tag_single_prefix = "Con la etiqueta"
+back_home = "Volver al inicio"
+all_projects = "Todos los proyectos"
+all_posts = "Todos los artículos"
+source_code = "GitHub"
+read_more = "Leer artículo"
+min_read = "min de lectura"
+toc_title = "En esta página"
+copy_code = "Copiar"
+code_copied = "Copiado"
+prev_post = "Anterior"
+next_post = "Siguiente"
+not_found_title = "404 — Página no encontrada"
+not_found_body = "La página que buscas no existe o se ha movido. Prueba a buscar con ⌘K o vuelve al inicio."
+
+[status]
+in_progress = "en curso"
+shipped = "publicado"
+side_quest = "proyecto paralelo"
+
+[cv]
+title = "Curriculum Vitae"
+print_button = "Imprimir / Guardar PDF"
+summary_title = "Resumen"
+summary = "Ingeniero de sistemas e interfaces en formación, centrado en sistemas operativos, microkernels y herramientas de desarrollo que hacen legibles los sistemas complejos."
+experience_title = "Experiencia"
+education_title = "Formación"
+leadership_title = "Liderazgo y voluntariado"
+languages_title = "Idiomas"
+focus_title = "Áreas de interés"
+projects_title = "Proyectos seleccionados"
+
+[palette]
+title = "Paleta de comandos"
+hint_navigate = "para navegar"
+hint_select = "para abrir"
+hint_close = "para cerrar"
+group_pages = "Páginas"
+group_projects = "Proyectos"
+group_blog = "Artículos"
+group_actions = "Acciones"
+action_toggle_theme = "Cambiar tema oscuro / claro"
+action_copy_email = "Copiar correo personal"
+action_print_cv = "Abrir e imprimir CV"
+action_switch_lang = "Cambiar idioma a"
+no_results = "Sin resultados."
+
+[footer]
+built_with = "Hecho con un SSG propio en Rust + búsqueda WASM"
+
+[[experience]]
+id = "ge-vernova"
+role = "Ingeniero de Software en prácticas"
+period = "Jul 2026 – Sep 2026 · Jornada completa · 3 meses"
+highlights = [
+  "Diseñé y construí un pipeline de datos tolerante a fallos en Rust (calamine, serde) para transformar resultados brutos de diagnóstico de laboratorio en informes accionables de mantenimiento predictivo para clientes industriales.",
+  "Implanté validación estricta con propagación explícita de errores legibles — sin fallbacks silenciosos ni valores por defecto implícitos — para que los técnicos de laboratorio puedan corregir los datos de entrada sin tocar el código fuente.",
+  "Automaticé flujos de extracción, validación e inyección con Python y Playwright para alimentar de forma limpia las suites de diagnóstico posteriores.",
+  "Reduje la producción de informes REX (Return of Experience) de ~8 horas a ~25 minutos por informe (~95 % de ahorro de tiempo) con salidas validadas y legibles.",
+]
+
+[[experience]]
+id = "disalfarm"
+role = "Técnico de TI y Sistemas en prácticas"
+period = "Jun 2024 – Ago 2024 · Jornada completa · 3 meses"
+highlights = [
+  "Diseñé y desarrollé una aplicación web para el seguimiento de contratos, unificando seguimientos manuales dispersos en un único sistema consultable.",
+  "Me encargué de la administración de bases de datos para procesos internos en Oracle DB, manteniendo los datos críticos de negocio fiables y consultables.",
+  "Colaboré con el equipo técnico para integrar soluciones en el flujo de datos, viendo cómo encaja cada ajuste individual en un pipeline logístico más amplio.",
+  "Aprendí cómo la precisión y la disciplina de procesos en un entorno farmacéutico regulado se trasladan directamente al trabajo riguroso en sistemas.",
+]
+
+[[education]]
+id = "insa-toulouse"
+period = "2023 – 2028 (previsto) · 4.º año · Orientación SIEC"
+details = [
+  "Especialización en SIEC (Systèmes Informatiques Embarqués Critiques) — sistemas embebidos críticos y en tiempo real.",
+  "Asignaturas: sistemas operativos, sistemas concurrentes y en tiempo real, arquitectura de computadores, arquitectura embebida (RTOS, drivers, compilación cruzada), seguridad en sistemas embebidos, fiabilidad (sûreté de fonctionnement) y desarrollo con microcontroladores STM32/ARM.",
+  "Programa IberINSA — primer año en modalidad bilingüe español/francés dentro de una promoción internacional.",
+  "Semestre de intercambio en la Universidad Tecnológica de Varsovia (WUT), Polonia (ene – jun 2027).",
+]
+
+[[roles]]
+id = "insa-sysadmin"
+role = "Administrador de Sistemas (Voluntario)"
+period = "2023 – Actualidad · Voluntariado"
+highlights = [
+  "Administro servidores, servicios y cuentas de usuario en los sistemas estudiantiles del INSA.",
+  "Mantengo servicios compartidos para el alumnado, gestionando la fiabilidad, el control de acceso y la operación diaria.",
+]
+
+[[roles]]
+id = "tutorinsa"
+role = "Copresidente"
+period = "2026 – 2027 · Curso académico"
+highlights = [
+  "Dirijo la asociación de tutorías que pone en contacto a estudiantes con tutores particulares.",
+  "Gestiono la planificación, la captación de tutores y la coordinación durante el curso académico.",
+]
+
+[[languages]]
+id = "es"
+name = "Español"
+level = "Nativo"
+
+[[languages]]
+id = "ca"
+name = "Catalán"
+level = "Nativo"
+
+[[languages]]
+id = "fr"
+name = "Francés"
+level = "Competencia profesional completa"
+
+[[languages]]
+id = "en"
+name = "Inglés"
+level = "Competencia profesional completa"
+
+[[languages]]
+id = "de"
+name = "Alemán"
+level = "Competencia laboral limitada"

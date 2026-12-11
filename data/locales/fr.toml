@@ -1,0 +1,192 @@
+# Locale française
+
+[meta]
+lang_name = "Français"
+lang_native = "FR"
+site_title = "Iker Saborit López"
+site_description = "Iker Saborit López — développement de systèmes d'exploitation et d'outils pour rendre les systèmes complexes lisibles"
+tagline = "passionné de micronoyaux · bidouilleur d'outillage · mordu de systèmes"
+availability = "À la recherche d'un stage pour l'été 2027 à l'international — logiciel bas niveau, systèmes embarqués."
+hero_intro = "Je suis Iker — j'aime casser des ordinateurs pour comprendre comment ils fonctionnent, puis en bâtir de meilleurs. Je travaille sur les systèmes d'exploitation et les micronoyaux, les outils de développement qui rendent les systèmes complexes lisibles, et à l'occasion sur l'outil de bout en bout qui fait simplement gagner des heures."
+
+[nav]
+home = "Accueil"
+projects = "Projets"
+blog = "Blog"
+cv = "CV"
+contact = "Contact"
+skip_to_content = "Aller au contenu"
+search_placeholder = "Rechercher projets, articles, tags, actions..."
+search_button = "Rechercher"
+theme_toggle = "Changer de thème"
+language_label = "Langue"
+
+[home]
+cta_projects = "Explorer les projets"
+cta_cv = "Voir le CV"
+cta_contact = "Me contacter"
+spec_location = "Localisation"
+spec_focus = "Domaine"
+spec_focus_value = "OS · Micronoyaux · Embarqué"
+spec_stack = "Stack principale"
+spec_stack_value = "Rust · C · Linux · STM32"
+spec_status = "Disponibilité"
+spec_status_value = "Stage été 2027"
+about_title = "À propos"
+about_paragraphs = [
+  "Je suis étudiant en 4e année d'école d'ingénieur à l'INSA Toulouse (Informatique et Réseaux), spécialité SIEC — systèmes informatiques embarqués critiques et temps réel. Ça, c'est ma moitié raisonnable.",
+  "L'autre moitié adore tout démonter. Je suis attiré par les systèmes d'exploitation (les micronoyaux en particulier), les systèmes expérimentaux, les nouvelles interfaces et les outils qui rendent les systèmes complexes lisibles plutôt qu'intimidants.",
+  "Avant tout, j'aime construire des choses vraiment utiles — que ce soit une architecture de noyau dans ma tête ou un outil de bout en bout qui fait gagner des heures sur un workflow fastidieux.",
+]
+focus_title = "Domaines clés"
+focus_items = [
+  "Systèmes d'exploitation et conception de micronoyaux",
+  "Développement de systèmes expérimentaux",
+  "Outils de développement et visualisation de systèmes",
+  "Interaction humain–système et nouvelles interfaces",
+  "Systèmes embarqués critiques et temps réel",
+]
+projects_title = "Projets phares"
+projects_all = "Tous les projets"
+experience_title = "Expérience"
+experience_full_cv = "CV complet & Formation"
+blog_title = "Derniers articles"
+blog_all = "Tous les articles"
+contact_title = "Contact"
+contact_body = "Envie de travailler ensemble, de discuter systèmes ou simplement de dire bonjour ? Écrivez-moi par e-mail ou retrouvez-moi sur GitHub et LinkedIn."
+contact_personal_email = "E-mail personnel"
+contact_univ_email = "E-mail universitaire"
+copy_email = "Copier l'e-mail"
+copied = "Copié !"
+
+[sections]
+projects_title = "Projets"
+projects_subtitle = "Code système, outillage pour développeurs et expérimentations délibérées pour comprendre comment tout fonctionne vraiment."
+blog_title = "Blog"
+blog_subtitle = "Notes sur l'ingénierie système, la création d'outils et l'apprentissage par le démontage."
+tags_title = "Tags"
+tags_subtitle = "Parcourir les projets et articles par thème."
+tag_single_prefix = "Tagué"
+back_home = "Retour à l'accueil"
+all_projects = "Tous les projets"
+all_posts = "Tous les articles"
+source_code = "GitHub"
+read_more = "Lire l'article"
+min_read = "min de lecture"
+toc_title = "Sur cette page"
+copy_code = "Copier"
+code_copied = "Copié"
+prev_post = "Précédent"
+next_post = "Suivant"
+not_found_title = "404 — Page introuvable"
+not_found_body = "La page que vous cherchez n'existe pas ou a été déplacée. Essayez de rechercher avec ⌘K ou de revenir à l'accueil."
+
+[status]
+in_progress = "en cours"
+shipped = "livré"
+side_quest = "quête annexe"
+
+[cv]
+title = "Curriculum Vitae"
+print_button = "Imprimer / Enregistrer en PDF"
+summary_title = "Profil"
+summary = "Futur ingénieur systèmes et interfaces, spécialisé dans les systèmes d'exploitation, les micronoyaux et les outils de développement qui rendent les systèmes complexes lisibles."
+experience_title = "Expérience"
+education_title = "Formation"
+leadership_title = "Engagement & Responsabilités"
+languages_title = "Langues"
+focus_title = "Domaines clés"
+projects_title = "Projets sélectionnés"
+
+[palette]
+title = "Palette de commandes"
+hint_navigate = "pour naviguer"
+hint_select = "pour ouvrir"
+hint_close = "pour fermer"
+group_pages = "Pages"
+group_projects = "Projets"
+group_blog = "Articles"
+group_actions = "Actions"
+action_toggle_theme = "Basculer thème sombre / clair"
+action_copy_email = "Copier l'e-mail personnel"
+action_print_cv = "Ouvrir et imprimer le CV"
+action_switch_lang = "Passer la langue en"
+no_results = "Aucun résultat correspondant."
+
+[footer]
+built_with = "Généré avec un SSG maison en Rust + recherche WASM"
+
+[[experience]]
+id = "ge-vernova"
+role = "Stagiaire Ingénieur Logiciel"
+period = "Juil. 2026 – Sept. 2026 · Temps plein · 3 mois"
+highlights = [
+  "Conception et développement d'un pipeline de données tolérant aux pannes en Rust (calamine, serde) pour transformer des résultats bruts de diagnostic de laboratoire en rapports exploitables de maintenance prédictive pour des clients industriels.",
+  "Mise en place d'une validation stricte avec propagation explicite et lisible des erreurs — sans solutions de repli silencieuses ni valeurs par défaut implicites — afin que les opérateurs de laboratoire puissent corriger les données d'entrée sans toucher au code source.",
+  "Automatisation des workflows d'extraction, de validation et d'injection avec Python et Playwright pour alimenter proprement les suites de diagnostic en aval.",
+  "Réduction du temps de production des rapports REX (Retour d'Expérience) de ~8 heures à ~25 minutes par rapport (~95 % de gain de temps) avec des sorties validées et lisibles.",
+]
+
+[[experience]]
+id = "disalfarm"
+role = "Stagiaire IT & Systèmes"
+period = "Juin 2024 – Août 2024 · Temps plein · 3 mois"
+highlights = [
+  "Conception et développement d'une application web de suivi des contrats, transformant un suivi manuel dispersé en un système unique et facilement consultable.",
+  "Administration de bases de données pour les processus internes sous Oracle DB, garantissant la fiabilité et l'interrogabilité des données critiques.",
+  "Collaboration avec l'équipe technique pour intégrer les solutions dans le flux de données, en observant comment chaque correctif s'insère dans un pipeline logistique plus vaste.",
+  "Découverte de la façon dont la rigueur et la discipline des processus en environnement pharmaceutique réglementé se transposent directement à l'ingénierie système.",
+]
+
+[[education]]
+id = "insa-toulouse"
+period = "2023 – 2028 (prévu) · 4e année · Parcours SIEC"
+details = [
+  "Spécialisation SIEC (Systèmes Informatiques Embarqués Critiques) — systèmes embarqués temps réel et critiques.",
+  "Enseignements : systèmes d'exploitation, systèmes concurrents et temps réel, architecture des ordinateurs, architecture embarquée (RTOS, pilotes, compilation croisée), sécurité des systèmes embarqués, sûreté de fonctionnement et développement sur microcontrôleurs STM32/ARM.",
+  "Programme IberINSA — première année en cursus bilingue franco-espagnol au sein d'une promotion internationale.",
+  "Semestre d'échange à l'Université de technologie de Varsovie (WUT), Pologne (janv. – juin 2027).",
+]
+
+[[roles]]
+id = "insa-sysadmin"
+role = "Administrateur Système (Bénévole)"
+period = "2023 – Présent · Bénévolat"
+highlights = [
+  "Administration des serveurs étudiants, des services et des comptes utilisateurs sur l'infrastructure étudiante de l'INSA.",
+  "Maintien des services partagés pour la communauté étudiante : fiabilité, contrôle d'accès et exploitation quotidienne.",
+]
+
+[[roles]]
+id = "tutorinsa"
+role = "Co-président"
+period = "2026 – 2027 · Année universitaire"
+highlights = [
+  "Direction de l'association de tutorat mettant en relation des étudiants avec des tuteurs particuliers.",
+  "Gestion de la planification, du recrutement des tuteurs et de la coordination sur l'année universitaire.",
+]
+
+[[languages]]
+id = "es"
+name = "Espagnol"
+level = "Langue maternelle"
+
+[[languages]]
+id = "ca"
+name = "Catalan"
+level = "Langue maternelle"
+
+[[languages]]
+id = "fr"
+name = "Français"
+level = "Courant (niveau professionnel)"
+
+[[languages]]
+id = "en"
+name = "Anglais"
+level = "Courant (niveau professionnel)"
+
+[[languages]]
+id = "de"
+name = "Allemand"
+level = "Notions / Niveau professionnel limité"

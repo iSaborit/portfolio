@@ -1,7 +1,9 @@
-name: Deploy site to GitHub Pages
+name: Build, Verify & Deploy to GitHub Pages
 
 on:
   push:
+    branches: [master]
+  pull_request:
     branches: [master]
   workflow_dispatch:
 
@@ -18,18 +20,41 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-        with:
-          submodules: true
 
-      - name: Install Zola
+      - name: Setup Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+          components: rustfmt, clippy
+
+      - name: Cache Cargo artifacts
+        uses: Swatinem/rust-cache@v2
+
+      - name: Install wasm-bindgen-cli
         uses: taiki-e/install-action@v2
         with:
-          tool: zola@0.23.4
+          tool: wasm-bindgen-cli
 
-      - name: Build site
-        run: zola build
+      - name: Format check
+        run: cargo fmt --all -- --check
+
+      - name: Clippy lints
+        run: cargo clippy --workspace --all-targets -- -D warnings
+
+      - name: Run unit & integration tests
+        run: cargo test --workspace
+
+      - name: Validate schemas, links & 100% i18n parity
+        run: cargo run --release -p site-gen -- check --strict-i18n
+
+      - name: Build search-wasm (WebAssembly)
+        run: bash scripts/build-wasm.sh
+
+      - name: Build static site
+        run: cargo run --release -p site-gen -- build --out public
 
       - name: Deploy to gh-pages
+        if: github.event_name != 'pull_request'
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}

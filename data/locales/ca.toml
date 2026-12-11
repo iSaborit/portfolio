@@ -1,0 +1,192 @@
+# Traducció al català
+
+[meta]
+lang_name = "Català"
+lang_native = "CA"
+site_title = "Iker Saborit López"
+site_description = "Iker Saborit López — construint sistemes operatius i les eines que fan entenedors els sistemes complexos"
+tagline = "entusiasta dels micronuclis · remenador d'eines · friqui dels sistemes"
+availability = "Cerco pràctiques d'estiu el 2027 arreu del món — programari de baix nivell, sistemes encastats."
+hero_intro = "Soc l'Iker — m'agrada desmuntar ordinadors per entendre com funcionen i després construir-ne de millors. Treballo en sistemes operatius i micronuclis, en les eines per a desenvolupadors que fan entenedors els sistemes complexos, i de tant en tant en alguna eina d'extrem a extrem que simplement estalvia hores de feina."
+
+[nav]
+home = "Inici"
+projects = "Projectes"
+blog = "Blog"
+cv = "CV"
+contact = "Contacte"
+skip_to_content = "Salta al contingut"
+search_placeholder = "Cerca projectes, articles, etiquetes, accions..."
+search_button = "Cerca"
+theme_toggle = "Canvia el tema de color"
+language_label = "Idioma"
+
+[home]
+cta_projects = "Explora els projectes"
+cta_cv = "Consulta el CV"
+cta_contact = "Posa't en contacte"
+spec_location = "Ubicació"
+spec_focus = "Àmbit"
+spec_focus_value = "SO · Micronuclis · Encastats"
+spec_stack = "Stack principal"
+spec_stack_value = "Rust · C · Linux · STM32"
+spec_status = "Disponibilitat"
+spec_status_value = "Pràctiques estiu 2027"
+about_title = "Sobre mi"
+about_paragraphs = [
+  "Soc estudiant de 4t curs d'enginyeria a l'INSA Toulouse (Informatique et Réseaux), especialitzat en SIEC — sistemes encastats crítics i en temps real. Aquesta és la meva meitat responsable.",
+  "L'altra meitat simplement gaudeix desmuntant coses. M'atrauen els sistemes operatius (sobretot els micronuclis), els sistemes experimentals, les noves interfícies i les eines que fan que els sistemes complexos resultin entenedors en lloc d'intimidants.",
+  "Sobretot m'importa construir coses que siguin realment útils — tant si és el disseny d'un nucli que em ronda pel cap com una eina d'extrem a extrem que estalvia hores d'un flux de treball feixuc.",
+]
+focus_title = "Àrees d'interès"
+focus_items = [
+  "Sistemes operatius i disseny de micronuclis",
+  "Desenvolupament de sistemes experimentals",
+  "Eines per a desenvolupadors i visualització de sistemes",
+  "Interacció persona-sistema i noves interfícies",
+  "Sistemes encastats crítics i en temps real",
+]
+projects_title = "Projectes destacats"
+projects_all = "Tots els projectes"
+experience_title = "Experiència"
+experience_full_cv = "CV complet i formació"
+blog_title = "Últims articles"
+blog_all = "Tots els articles"
+contact_title = "Contacte"
+contact_body = "Vols que treballem plegats, parlar de sistemes o simplement saludar? Escriu-me per correu electrònic o troba'm a GitHub i LinkedIn."
+contact_personal_email = "Correu personal"
+contact_univ_email = "Correu universitari"
+copy_email = "Copia el correu"
+copied = "Copiat!"
+
+[sections]
+projects_title = "Projectes"
+projects_subtitle = "Codi de sistemes, eines per a desenvolupadors i experiments deliberats fets per entendre com funcionen realment les coses."
+blog_title = "Blog"
+blog_subtitle = "Apunts sobre enginyeria de sistemes, creació d'eines i aprendre desmuntant coses."
+tags_title = "Etiquetes"
+tags_subtitle = "Explora projectes i articles per tema."
+tag_single_prefix = "Etiquetat amb"
+back_home = "Torna a l'inici"
+all_projects = "Tots els projectes"
+all_posts = "Tots els articles"
+source_code = "GitHub"
+read_more = "Llegeix l'article"
+min_read = "min de lectura"
+toc_title = "En aquesta pàgina"
+copy_code = "Copia"
+code_copied = "Copiat"
+prev_post = "Anterior"
+next_post = "Següent"
+not_found_title = "404 — Pàgina no trobada"
+not_found_body = "La pàgina que cerques no existeix o s'ha mogut. Prova de cercar amb ⌘K o torna a l'inici."
+
+[status]
+in_progress = "en curs"
+shipped = "publicat"
+side_quest = "missió secundària"
+
+[cv]
+title = "Currículum Vitae"
+print_button = "Imprimeix / Desa en PDF"
+summary_title = "Resum"
+summary = "Enginyer de sistemes i interfícies en formació, centrat en sistemes operatius, micronuclis i les eines per a desenvolupadors que fan entenedors els sistemes complexos."
+experience_title = "Experiència"
+education_title = "Formació"
+leadership_title = "Lideratge i voluntariat"
+languages_title = "Idiomes"
+focus_title = "Àrees d'interès"
+projects_title = "Projectes seleccionats"
+
+[palette]
+title = "Paleta d'ordres"
+hint_navigate = "per navegar"
+hint_select = "per obrir"
+hint_close = "per tancar"
+group_pages = "Pàgines"
+group_projects = "Projectes"
+group_blog = "Articles"
+group_actions = "Accions"
+action_toggle_theme = "Canvia entre tema fosc i clar"
+action_copy_email = "Copia el correu personal"
+action_print_cv = "Obre i imprimeix el CV"
+action_switch_lang = "Canvia l'idioma a"
+no_results = "Cap resultat coincident."
+
+[footer]
+built_with = "Fet amb un SSG propi en Rust + cerca en WASM"
+
+[[experience]]
+id = "ge-vernova"
+role = "Enginyer de programari en pràctiques"
+period = "Jul. 2026 – Set. 2026 · Jornada completa · 3 mesos"
+highlights = [
+  "Vaig dissenyar i construir un pipeline de dades tolerant a fallades en Rust (calamine, serde) per transformar resultats bruts de diagnòstic de laboratori en informes accionables de manteniment predictiu per a clients industrials.",
+  "Vaig imposar una validació estricta amb propagació d'errors explícita i llegible per a humans — sense valors per defecte implícits ni mecanismes silenciosos de reserva — perquè els operadors de laboratori puguin corregir les dades d'entrada sense tocar el codi font.",
+  "Vaig automatitzar els fluxos d'extracció, validació i injecció amb Python i Playwright per alimentar de manera neta les suites de diagnòstic posteriors.",
+  "Vaig reduir l'elaboració dels informes REX (retorn d'experiència) d'aprox. 8 hores a aprox. 25 minuts per informe (~95% d'estalvi de temps) amb sortides validades i llegibles.",
+]
+
+[[experience]]
+id = "disalfarm"
+role = "Tècnic de TI i sistemes en pràctiques"
+period = "Jun. 2024 – Ag. 2024 · Jornada completa · 3 mesos"
+highlights = [
+  "Vaig dissenyar i desenvolupar una aplicació web per al seguiment de contractes, convertint un control manual dispers en un únic sistema cercable.",
+  "Vaig gestionar l'administració de bases de dades per a processos interns sobre Oracle DB, mantenint les dades crítiques de negoci fiables i consultables.",
+  "Vaig col·laborar amb l'equip tècnic per integrar solucions dins del flux de dades, veient com cada correcció individual encaixa en una cadena logística més gran.",
+  "Vaig aprendre com la precisió i la disciplina de processos en un entorn farmacèutic regulat es traslladen directament a un treball rigorós de sistemes.",
+]
+
+[[education]]
+id = "insa-toulouse"
+period = "2023 – 2028 (previst) · 4t curs · orientació SIEC"
+details = [
+  "Especialització en SIEC (Systèmes Informatiques Embarqués Critiques) — sistemes encastats crítics i en temps real.",
+  "Assignatures: sistemes operatius, sistemes concurrents i en temps real, arquitectura de computadors, arquitectura encastada (RTOS, controladors, compilació creuada), seguretat en sistemes encastats, seguretat de funcionament (sûreté de fonctionnement) i desenvolupament amb microcontroladors STM32/ARM.",
+  "Programa IberINSA — primer curs en un itinerari bilingüe francès/espanyol dins d'una promoció internacional.",
+  "Semestre d'intercanvi a la Universitat Tecnològica de Varsòvia (WUT), Polònia (gen. – jun. 2027).",
+]
+
+[[roles]]
+id = "insa-sysadmin"
+role = "Administrador de sistemes (Voluntari)"
+period = "2023 – Actualitat · Voluntariat"
+highlights = [
+  "Administro servidors d'estudiants, serveis i comptes d'usuari als sistemes estudiantils de l'INSA.",
+  "Mantinc serveis compartits per al col·lectiu d'estudiants, gestionant-ne la fiabilitat, el control d'accés i l'operativa diària.",
+]
+
+[[roles]]
+id = "tutorinsa"
+role = "Copresident"
+period = "2026 – 2027 · Curs acadèmic"
+highlights = [
+  "Dirigeixo l'associació de tutoria que posa en contacte estudiants amb professors particulars.",
+  "Gestiono la planificació, la captació de tutors i la coordinació durant el curs acadèmic.",
+]
+
+[[languages]]
+id = "es"
+name = "Castellà"
+level = "Natiu"
+
+[[languages]]
+id = "ca"
+name = "Català"
+level = "Natiu"
+
+[[languages]]
+id = "fr"
+name = "Francès"
+level = "Competència professional completa"
+
+[[languages]]
+id = "en"
+name = "Anglès"
+level = "Competència professional completa"
+
+[[languages]]
+id = "de"
+name = "Alemany"
+level = "Competència professional limitada"

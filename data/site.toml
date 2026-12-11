@@ -1,0 +1,61 @@
+# Invariant site configuration (shared across all locales).
+# All translatable copy lives in data/locales/{en,fr,es,ca}.toml.
+
+base_url = "https://iSaborit.github.io/portfolio"
+author = "Iker Saborit López"
+profile_image = "/img/profile.png"
+email = "iker.saborit05@gmail.com"
+univ_email = "saborit-lope@insa-toulouse.fr"
+github = "https://github.com/iSaborit"
+github_handle = "github.com/iSaborit"
+linkedin = "https://fr.linkedin.com/in/ikersaborit"
+location = "Toulouse, France"
+
+[[experience]]
+id = "ge-vernova"
+company = "GE Vernova — Laboratoire Oksman Seraphin"
+url = "https://www.gevernova.com/electrification/services/laboratoire-oksman-seraphin/index"
+url_label = "gevernova.com/laboratoire-oksman-seraphin"
+tech = ["Rust", "Python", "Playwright", "egui", "tokio", "serde"]
+
+[[experience]]
+id = "disalfarm"
+company = "Disalfarm — Pharmacy Logistics"
+url = "https://www.disalfarm.com/en"
+url_label = "disalfarm.com"
+tech = ["Oracle DB", "SQL", ".NET", "C#"]
+
+[[education]]
+id = "insa-toulouse"
+school = "INSA Toulouse — Diplôme d'Ingénieur (M.Eng.)"
+program = "Informatique & Réseaux"
+
+[[roles]]
+id = "insa-sysadmin"
+organization = "INSA Toulouse — Student Infrastructure"
+tech = ["Linux", "Sysadmin", "Servers"]
+
+[[roles]]
+id = "tutorinsa"
+organization = "TutorINSA — INSA Toulouse"
+tech = ["Organization", "Administration", "Teaching"]
+
+[[languages]]
+id = "es"
+code = "ES"
+
+[[languages]]
+id = "ca"
+code = "CA"
+
+[[languages]]
+id = "fr"
+code = "FR"
+
+[[languages]]
+id = "en"
+code = "EN"
+
+[[languages]]
+id = "de"
+code = "DE"

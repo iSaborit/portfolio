@@ -1,0 +1,192 @@
+# English locale (canonical source of truth)
+
+[meta]
+lang_name = "English"
+lang_native = "EN"
+site_title = "Iker Saborit López"
+site_description = "Iker Saborit López — building operating systems and the tools that make complex systems legible"
+tagline = "microkernel enthusiast · tooling tinkerer · systems nerd"
+availability = "Seeking a Summer 2027 internship worldwide — low-level software, embedded systems."
+hero_intro = "I'm Iker — I like breaking computers to understand how they work, then building better ones. I work on operating systems and microkernels, the developer tools that make complex systems legible, and the occasional end-to-end tool that just saves people hours."
+
+[nav]
+home = "Home"
+projects = "Projects"
+blog = "Blog"
+cv = "CV"
+contact = "Contact"
+skip_to_content = "Skip to content"
+search_placeholder = "Search projects, posts, tags, actions..."
+search_button = "Search"
+theme_toggle = "Toggle color theme"
+language_label = "Language"
+
+[home]
+cta_projects = "Explore projects"
+cta_cv = "View CV"
+cta_contact = "Get in touch"
+spec_location = "Location"
+spec_focus = "Focus"
+spec_focus_value = "OS · Microkernels · Embedded"
+spec_stack = "Primary Stack"
+spec_stack_value = "Rust · C · Linux · STM32"
+spec_status = "Availability"
+spec_status_value = "Summer 2027 Internship"
+about_title = "About"
+about_paragraphs = [
+  "I'm a 4th-year engineering student at INSA Toulouse (Informatique et Réseaux), specializing in SIEC — real-time and safety-critical embedded systems. That's the responsible half of me.",
+  "The other half just likes to take things apart. I'm drawn to operating systems (microkernels especially), experimental systems, new interfaces, and the tools that make complex systems legible instead of intimidating.",
+  "Mostly I care about building things that are actually useful — whether that's a kernel design in my head or an end-to-end tool that shaves hours off a tedious workflow.",
+]
+focus_title = "Focus Areas"
+focus_items = [
+  "Operating systems & microkernel design",
+  "Experimental systems development",
+  "Developer tools & systems visualization",
+  "Human–system interaction & new interfaces",
+  "Critical & real-time embedded systems",
+]
+projects_title = "Featured Projects"
+projects_all = "All projects"
+experience_title = "Experience"
+experience_full_cv = "Full CV & Education"
+blog_title = "Latest Writing"
+blog_all = "All posts"
+contact_title = "Contact"
+contact_body = "Want to work together, discuss systems, or just say hi? Reach out by email or find me on GitHub and LinkedIn."
+contact_personal_email = "Personal Email"
+contact_univ_email = "University Email"
+copy_email = "Copy email"
+copied = "Copied!"
+
+[sections]
+projects_title = "Projects"
+projects_subtitle = "Systems code, developer tooling, and deliberate experiments built to understand how things actually work."
+blog_title = "Blog"
+blog_subtitle = "Notes on systems engineering, building tools, and learning by taking things apart."
+tags_title = "Tags"
+tags_subtitle = "Browse projects and writing by topic."
+tag_single_prefix = "Tagged with"
+back_home = "Back home"
+all_projects = "All projects"
+all_posts = "All posts"
+source_code = "GitHub"
+read_more = "Read write-up"
+min_read = "min read"
+toc_title = "On this page"
+copy_code = "Copy"
+code_copied = "Copied"
+prev_post = "Previous"
+next_post = "Next"
+not_found_title = "404 — Page not found"
+not_found_body = "The page you're looking for doesn't exist or moved. Try searching with ⌘K or heading back home."
+
+[status]
+in_progress = "in progress"
+shipped = "shipped"
+side_quest = "side quest"
+
+[cv]
+title = "Curriculum Vitae"
+print_button = "Print / Save PDF"
+summary_title = "Summary"
+summary = "Systems & interface engineer in training, focused on operating systems, microkernels, and the developer tools that make complex systems legible."
+experience_title = "Experience"
+education_title = "Education"
+leadership_title = "Leadership & Service"
+languages_title = "Languages"
+focus_title = "Focus Areas"
+projects_title = "Selected Projects"
+
+[palette]
+title = "Command Palette"
+hint_navigate = "to navigate"
+hint_select = "to open"
+hint_close = "to close"
+group_pages = "Pages"
+group_projects = "Projects"
+group_blog = "Writing"
+group_actions = "Actions"
+action_toggle_theme = "Toggle Dark / Light Theme"
+action_copy_email = "Copy Personal Email"
+action_print_cv = "Open & Print CV"
+action_switch_lang = "Switch language to"
+no_results = "No matching results."
+
+[footer]
+built_with = "Built with a custom Rust SSG + WASM search"
+
+[[experience]]
+id = "ge-vernova"
+role = "Software Engineering Intern"
+period = "Jul 2026 – Sep 2026 · Full-time · 3 months"
+highlights = [
+  "Designed and built a fault-tolerant data pipeline in Rust (calamine, serde) to turn raw laboratory diagnostic results into actionable predictive-maintenance reports for industrial clients.",
+  "Enforced strict validation with explicit, human-readable error propagation — no silent fallbacks or implicit defaults — so lab operators can correct input data without touching source code.",
+  "Automated extraction, validation and injection workflows with Python and Playwright to feed results cleanly into downstream diagnostic suites.",
+  "Cut REX (Return of Experience) report production from ~8 hours to ~25 minutes per report (~95% time saved) with validated, human-readable outputs.",
+]
+
+[[experience]]
+id = "disalfarm"
+role = "IT & Systems Intern"
+period = "Jun 2024 – Aug 2024 · Full-time · 3 months"
+highlights = [
+  "Designed and developed a web application for tracking contracts, turning scattered manual follow-up into one findable system.",
+  "Handled database administration for internal processes on Oracle DB, keeping business-critical data reliable and queryable.",
+  "Collaborated with the technical team to integrate solutions into the data flow, seeing how individual fixes fit into a larger logistics pipeline.",
+  "Learned how precision and process discipline in a regulated pharma environment carry directly into rigorous systems work.",
+]
+
+[[education]]
+id = "insa-toulouse"
+period = "2023 – 2028 (expected) · 4th year · SIEC orientation"
+details = [
+  "Specializing in SIEC (Systèmes Informatiques Embarqués Critiques) — real-time and safety-critical embedded systems.",
+  "Coursework: operating systems, concurrent & real-time systems, computer architecture, embedded architecture (RTOS, drivers, cross-compilation), embedded systems security, dependability (sûreté de fonctionnement), and STM32/ARM microcontroller development.",
+  "IberINSA program — first year in a bilingual French/Spanish track within an international cohort.",
+  "Exchange semester at Warsaw University of Technology (WUT), Poland (Jan – Jun 2027).",
+]
+
+[[roles]]
+id = "insa-sysadmin"
+role = "System Administrator (Volunteer)"
+period = "2023 – Present · Volunteer"
+highlights = [
+  "Administer student servers, services and user accounts across INSA's student systems.",
+  "Maintain shared services for the student body, handling reliability, access control and day-to-day operations.",
+]
+
+[[roles]]
+id = "tutorinsa"
+role = "Co-president"
+period = "2026 – 2027 · Academic year"
+highlights = [
+  "Run the tutoring organization that matches students with private tutors.",
+  "Handle scheduling, tutor recruitment and coordination for the academic year.",
+]
+
+[[languages]]
+id = "es"
+name = "Spanish"
+level = "Native"
+
+[[languages]]
+id = "ca"
+name = "Catalan"
+level = "Native"
+
+[[languages]]
+id = "fr"
+name = "French"
+level = "Full professional"
+
+[[languages]]
+id = "en"
+name = "English"
+level = "Full professional"
+
+[[languages]]
+id = "de"
+name = "German"
+level = "Limited working"
