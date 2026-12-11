@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Iker Saborit López</title>
+  <link>https://iSaborit.github.io/portfolio/</link>
+  <description>Iker Saborit López — building operating systems and the tools that make complex systems legible</description>
+  <language>en</language>
+  <atom:link href="https://iSaborit.github.io/portfolio/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Do What You Don&apos;t Want</title>
+    <link>https://iSaborit.github.io/portfolio/blog/useless-projects/</link>
+    <guid>https://iSaborit.github.io/portfolio/blog/useless-projects/</guid>
+    <description>Stuck waiting for the perfect idea, I built a deliberately useless htop clone instead — and learned more in ten hours than in months of thinking.</description>
+    <pubDate>2026-07-26T00:00:00Z</pubDate>
+  </item>
+</channel>
+</rss>

@@ -1,78 +1,355 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/</loc>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/blog/</loc>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/blog/useless-projects/</loc>
-        <lastmod>2026-07-26</lastmod>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/cv/</loc>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/projects/</loc>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/projects/cano/</loc>
-        <lastmod>2026-09-04</lastmod>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/projects/custom-top/</loc>
-        <lastmod>2026-03-04</lastmod>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/projects/http-ctoy/</loc>
-        <lastmod>2026-04-10</lastmod>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/projects/rudist/</loc>
-        <lastmod>2026-09-05</lastmod>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/projects/webgame/</loc>
-        <lastmod>2026-08-13</lastmod>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/tags/</loc>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/tags/c/</loc>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/tags/cli/</loc>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/tags/gamedev/</loc>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/tags/javascript/</loc>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/tags/learning/</loc>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/tags/macos/</loc>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/tags/networking/</loc>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/tags/redis/</loc>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/tags/rust/</loc>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/tags/systems/</loc>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/tags/tui/</loc>
-    </url>
-    <url>
-        <loc>https://iSaborit.github.io/portfolio/tags/web/</loc>
-    </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/ca/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/fr/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/es/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/ca/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/blog/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/fr/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/blog/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/es/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/blog/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/ca/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/blog/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/cv/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/cv/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/cv/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/cv/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/cv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/cv/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/fr/cv/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/cv/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/cv/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/cv/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/cv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/cv/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/es/cv/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/cv/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/cv/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/cv/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/cv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/cv/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/ca/cv/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/cv/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/cv/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/cv/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/cv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/cv/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/tags/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/tags/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/tags/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/tags/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/tags/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/tags/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/fr/tags/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/tags/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/tags/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/tags/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/tags/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/tags/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/es/tags/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/tags/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/tags/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/tags/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/tags/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/tags/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/ca/tags/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/tags/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/tags/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/tags/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/tags/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/tags/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/projects/rudist/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/rudist/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/rudist/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/rudist/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/rudist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/rudist/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/fr/projects/rudist/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/rudist/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/rudist/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/rudist/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/rudist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/rudist/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/es/projects/rudist/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/rudist/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/rudist/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/rudist/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/rudist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/rudist/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/ca/projects/rudist/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/rudist/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/rudist/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/rudist/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/rudist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/rudist/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/projects/cano/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/cano/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/cano/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/cano/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/cano/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/cano/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/fr/projects/cano/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/cano/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/cano/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/cano/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/cano/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/cano/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/es/projects/cano/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/cano/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/cano/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/cano/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/cano/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/cano/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/ca/projects/cano/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/cano/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/cano/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/cano/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/cano/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/cano/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/projects/webgame/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/webgame/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/webgame/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/webgame/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/webgame/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/webgame/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/fr/projects/webgame/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/webgame/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/webgame/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/webgame/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/webgame/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/webgame/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/es/projects/webgame/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/webgame/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/webgame/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/webgame/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/webgame/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/webgame/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/ca/projects/webgame/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/webgame/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/webgame/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/webgame/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/webgame/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/webgame/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/projects/http-ctoy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/http-ctoy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/http-ctoy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/http-ctoy/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/http-ctoy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/http-ctoy/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/fr/projects/http-ctoy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/http-ctoy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/http-ctoy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/http-ctoy/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/http-ctoy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/http-ctoy/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/es/projects/http-ctoy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/http-ctoy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/http-ctoy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/http-ctoy/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/http-ctoy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/http-ctoy/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/ca/projects/http-ctoy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/http-ctoy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/http-ctoy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/http-ctoy/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/http-ctoy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/http-ctoy/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/projects/custom-top/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/custom-top/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/custom-top/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/custom-top/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/custom-top/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/custom-top/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/fr/projects/custom-top/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/custom-top/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/custom-top/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/custom-top/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/custom-top/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/custom-top/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/es/projects/custom-top/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/custom-top/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/custom-top/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/custom-top/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/custom-top/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/custom-top/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/ca/projects/custom-top/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/projects/custom-top/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/projects/custom-top/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/projects/custom-top/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/projects/custom-top/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/projects/custom-top/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/blog/useless-projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/blog/useless-projects/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/blog/useless-projects/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/blog/useless-projects/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/blog/useless-projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/blog/useless-projects/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/fr/blog/useless-projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/blog/useless-projects/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/blog/useless-projects/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/blog/useless-projects/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/blog/useless-projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/blog/useless-projects/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/es/blog/useless-projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/blog/useless-projects/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/blog/useless-projects/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/blog/useless-projects/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/blog/useless-projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/blog/useless-projects/"/>
+  </url>
+  <url>
+    <loc>https://iSaborit.github.io/portfolio/ca/blog/useless-projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iSaborit.github.io/portfolio/blog/useless-projects/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://iSaborit.github.io/portfolio/fr/blog/useless-projects/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iSaborit.github.io/portfolio/es/blog/useless-projects/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iSaborit.github.io/portfolio/ca/blog/useless-projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iSaborit.github.io/portfolio/blog/useless-projects/"/>
+  </url>
 </urlset>
